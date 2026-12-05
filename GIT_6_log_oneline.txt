@@ -1,0 +1,4 @@
+ad25ef3 Dodaj README.md
+11cc7c1 Przywróć GIT_4_status1.txt oraz zapisz pliki statusu
+f9ea0d5 Dodaj GIT_4_status1.txt i GIT_4_status2.txt
+f6d6486 Dodaj GIT_1_idea.txt i GIT_2_version.txt

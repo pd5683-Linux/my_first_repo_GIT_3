@@ -1,0 +1,18 @@
+commit ad25ef33ae3cde76b6495abce87a972b89ad98f6
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 02:32:19 2026 +0100
+
+    Dodaj README.md
+
+diff --git a/README.md b/README.md
+new file mode 100644
+index 0000000..4cade8a
+--- /dev/null
++++ b/README.md
+@@ -0,0 +1,6 @@
++# my_first_repo_GIT_3
++
++* **Przedmiot:** Bioinformatyka
++* **Repozytorium:** my_first_repo_GIT_3
++* **Imię i nazwisko:** Ewelina Jałonicka
++* **Numer słuchacza:** pd5683
