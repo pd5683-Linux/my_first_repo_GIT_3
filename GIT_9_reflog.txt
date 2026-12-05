@@ -1,0 +1,57 @@
+c745b12 HEAD@{0}: commit: GIT_9: historia po resecie
+eebcab6 HEAD@{1}: reset: moving to HEAD~1
+2efa67b HEAD@{2}: commit: GIT_9: historia przed resetem
+eebcab6 HEAD@{3}: checkout: moving from master to master
+eebcab6 HEAD@{4}: reset: moving to eebcab6
+2f9da11 HEAD@{5}: checkout: moving from master to master
+2f9da11 HEAD@{6}: checkout: moving from master to master
+2f9da11 HEAD@{7}: commit: GIT_9: historia na gałęzi skasowany-commit
+f4dca86 HEAD@{8}: commit: GIT_9: zapis reflog
+5ec3c40 HEAD@{9}: commit: GIT_9: historia po resecie
+0d2d1aa HEAD@{10}: reset: moving to HEAD~1
+38476a1 HEAD@{11}: commit: GIT_9: historia przed resetem
+0d2d1aa HEAD@{12}: checkout: moving from master to master
+0d2d1aa HEAD@{13}: merge skasowany-commit: Fast-forward
+f8d3242 HEAD@{14}: checkout: moving from skasowany-commit to master
+0d2d1aa HEAD@{15}: commit: GIT_9: historia na gałęzi skasowany-commit
+f8d3242 HEAD@{16}: checkout: moving from master to skasowany-commit
+f8d3242 HEAD@{17}: commit: GIT_9: zapis reflog
+2d5d340 HEAD@{18}: commit: GIT_9: historia po resecie
+eebcab6 HEAD@{19}: reset: moving to HEAD~1
+3daa9d2 HEAD@{20}: reset: moving to HEAD~1
+3df1567 HEAD@{21}: commit: GIT_9: historia przed resetem
+3daa9d2 HEAD@{22}: checkout: moving from test to master
+079b585 HEAD@{23}: commit: Zapisanie grafu historii po cherry-pick do GIT_8_cherry-pick_done.txt
+0c9abf7 HEAD@{24}: commit: Dodanie grafu historii do GIT_8_cherry-pick.txt na gałęzi test
+4bde96e HEAD@{25}: checkout: moving from master to test
+3daa9d2 HEAD@{26}: commit: Zapisanie historii po rebase do GIT_8_rebase.txt
+eebcab6 HEAD@{27}: rebase (finish): returning to refs/heads/master
+eebcab6 HEAD@{28}: rebase (start): checkout HEAD~2
+eebcab6 HEAD@{29}: commit: GIT_8: uzupełnienie
+d420cef HEAD@{30}: commit: GIT_8: stan repozytorium
+d360385 HEAD@{31}: commit: Przywrócenie i zatwierdzenie plików ze schowka w zadaniu GIT_8
+c8b4ba1 HEAD@{32}: reset: moving to HEAD
+c8b4ba1 HEAD@{33}: merge test: Merge made by the 'ort' strategy.
+be1137c HEAD@{34}: checkout: moving from test to master
+4bde96e HEAD@{35}: commit: Zapisanie różnic git diff HEAD~1 HEAD do GIT_8_diff.txt
+ffd11b2 HEAD@{36}: commit: Zapisanie historii log do GIT_8_log.txt na gałęzi test
+728d9db HEAD@{37}: checkout: moving from master to test
+be1137c HEAD@{38}: commit: Zapisanie listy schowka git stash w zadaniu GIT_8
+74e3684 HEAD@{39}: reset: moving to HEAD
+74e3684 HEAD@{40}: commit: Dodanie grafu historii gałęzi do GIT_7_branch.txt
+83053e3 HEAD@{41}: commit (merge): Rozwiązanie konfliktu w README.md i scalenie gałęzi test
+41e7e38 HEAD@{42}: checkout: moving from test to master
+728d9db HEAD@{43}: commit: Dopisz tekst powodujący konflikt w README.md na gałęzi test
+40ea42a HEAD@{44}: checkout: moving from master to test
+41e7e38 HEAD@{45}: commit: Aktualizacja README.md na gałęzi master
+7b430a3 HEAD@{46}: checkout: moving from test to master
+40ea42a HEAD@{47}: commit: Dodanie plików GIT_7_ls, GIT_7_status i GIT_7_log na gałęzi test
+7b430a3 HEAD@{48}: checkout: moving from master to test
+7b430a3 HEAD@{49}: commit: Dodaj kolejne 3 komendy historii do GIT_6
+064a87f HEAD@{50}: commit: Dodaj kolejne 3 komendy historii do GIT_6
+f35ca42 HEAD@{51}: commit: Zatwierdzenie plików
+381beca HEAD@{52}: commit: Dodanie plików GIT_6_log.txt, GIT_6_log_oneline.txt oraz GIT_6_show.txt
+ad25ef3 HEAD@{53}: commit: Dodaj README.md
+11cc7c1 HEAD@{54}: commit: Przywróć GIT_4_status1.txt oraz zapisz pliki statusu
+f9ea0d5 HEAD@{55}: commit: Dodaj GIT_4_status1.txt i GIT_4_status2.txt
+f6d6486 HEAD@{56}: commit (initial): Dodaj GIT_1_idea.txt i GIT_2_version.txt
