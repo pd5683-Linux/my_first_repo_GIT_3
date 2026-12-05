@@ -1,0 +1,47 @@
+commit 7b430a327c1c43025a60ff57f7c2394ac2ba17c4
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 03:11:25 2026 +0100
+
+    Dodaj kolejne 3 komendy historii do GIT_6
+
+commit 064a87f472d10f22d9ca669c1382b227db33a428
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 03:07:19 2026 +0100
+
+    Dodaj kolejne 3 komendy historii do GIT_6
+
+commit f35ca42a5b3dcd662b367b61a5996fbb0280bc7d
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 03:00:21 2026 +0100
+
+    Zatwierdzenie plików
+
+commit 381beca908ce902005a3cac7639ba0fc9a95094e
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 02:53:27 2026 +0100
+
+    Dodanie  plików GIT_6_log.txt, GIT_6_log_oneline.txt oraz GIT_6_show.txt
+
+commit ad25ef33ae3cde76b6495abce87a972b89ad98f6
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 02:32:19 2026 +0100
+
+    Dodaj README.md
+
+commit 11cc7c18472894da894ec1b88bce6a9b0a498813
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 02:30:44 2026 +0100
+
+    Przywróć GIT_4_status1.txt oraz zapisz pliki statusu
+
+commit f9ea0d51dd57b523af0d1513a8bff2654ff53d05
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 02:29:12 2026 +0100
+
+    Dodaj GIT_4_status1.txt i GIT_4_status2.txt
+
+commit f6d6486c2a3ec10d30af2888b778eb8614220edd
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 02:28:03 2026 +0100
+
+    Dodaj GIT_1_idea.txt i GIT_2_version.txt
