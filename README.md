@@ -5,3 +5,4 @@
 * **Imię i nazwisko:** Ewelina Jałonicka
 * **Numer słuchacza:** pd5683
 Praca z gałęziami i rozwiązywanie konfliktów.
+Tym wpisem chcemy spowodować konflikt.
