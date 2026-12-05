@@ -1,0 +1,1 @@
+stash@{0}: WIP on master: 74e3684 Dodanie grafu historii gałęzi do GIT_7_branch.txt
