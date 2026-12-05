@@ -6,3 +6,4 @@ Untracked files:
 	GIT_4_status2.txt
 
 nothing added to commit but untracked files present (use "git add" to track)
+Hello world

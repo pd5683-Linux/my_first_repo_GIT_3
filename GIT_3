@@ -1,0 +1,9 @@
+
+  656  mkdir -p ~/GIT_roboczy && cd ~/GIT_roboczy
+  657  git clone https://github.com/octocat/Hello-World.git && cd Hello-World
+  658  ls -la .git
+  659  git log
+  660  cd ~/GIT_roboczy
+  661  mkdir -p my_first_repo_GIT_3 && cd my_first_repo_GIT_3 && git init
+  662  ls -la .git
+  663  cd ~/GIT_roboczy/my_first_repo_GIT_3 && history -a && history 20 > GIT_3
