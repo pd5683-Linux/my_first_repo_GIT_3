@@ -1,0 +1,8 @@
+
+  823  head -n 5 GIT_9_komendy.txt && tail -n 5 GIT_9_komendy.txt
+  824  nano GIT_9_komendy.txt
+  825  ssh-keygen -t ed25519 -C "twoj_email@example.com" && eval "$(ssh-agent -s)" && ssh-add ~/.ssh/id_ed25519
+  826  ssh-keygen -t ed25519 -C "pd5683@pjwstk.edu.pl"~
+  827  cd ~/GIT_roboczy/my_first_repo_GIT_3 && git branch
+  828  git remote add origin git@github.com:pd5683-Linux/my_first_repo_GIT_3.git && git remote -v
+  829  git push -u origin master
