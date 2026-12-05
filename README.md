@@ -7,6 +7,5 @@
 * **Numer słuchacza:** *pd5683*
 * 05.12.2026
 * 14:38
-* 
-`git init`
+* `git init`
 
