@@ -1,0 +1,25 @@
+
+  688  cd ~/GIT_roboczy/my_first_repo_GIT_3 && git --version > GIT_2_version.txt
+  689  cp ~/GIT_1 ./GIT_1_idea.txt 2>/dev/null || echo "Pomysł do zadania GIT_1" > GIT_1_idea.txt
+  690  git add GIT_1_idea.txt GIT_2_version.txt && git commit -m "Dodaj GIT_1_idea.txt i GIT_2_version.txt"
+  691  git status
+  692  cd ~/GIT_roboczy/my_first_repo_GIT_3 && git status > GIT_4_status1.txt && git status > GIT_4_status2.txt && diff -u GIT_4_status1.txt GIT_4_status2.txt
+  693  git add GIT_4_status1.txt GIT_4_status2.txt && git commit -m "Dodaj GIT_4_status1.txt i GIT_4_status2.txt"
+  694  git rm GIT_4_status1.txt && echo "Hello world" >> GIT_4_status2.txt
+  695  git status > GIT_4_status3.txt
+  696  cd ~/GIT_roboczy/my_first_repo_GIT_3 && git restore --staged --worktree GIT_4_status1.txt
+  697  git status > GIT_4_restore.txt
+  698  git add . && git commit -m "Przywróć GIT_4_status1.txt oraz zapisz pliki statusu"
+  699  cd ~/GIT_roboczy/my_first_repo_GIT_3 && cat << 'EOF' > README.md
+# my_first_repo_GIT_3
+
+* **Przedmiot:** Bioinformatyka
+* **Repozytorium:** my_first_repo_GIT_3
+* **Imię i nazwisko:** Ewelina Jałonicka
+* **Numer słuchacza:** pd5683
+EOF
+
+  700  cat README.md
+  701  git add README.md && git commit -m "Dodaj README.md"
+  702  git status && git log --oneline
+  703  cd ~/GIT_roboczy/my_first_repo_GIT_3 && history 30 > GIT_4.txt

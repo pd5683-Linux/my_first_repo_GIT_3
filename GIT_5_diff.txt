@@ -1,0 +1,4 @@
+Zmiany:
+
+1. Utworzono nowy plik pod nazwą drugi_plik.txt (new file mode 100644),dodano do niego 2 linie tekstu: pustą linię oraz akapit zaczynający się od "Lorem ipsum dolor ...".
+2. Następnie zmodyfikowano  plik nowy_plik.txt, dopisując do niego linię o treści: "Hello world".
