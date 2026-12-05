@@ -1,33 +1,30 @@
-1. Utworzono nowy plik pod nazwą drugi_plik.txt (new file mode 100644),dodano do niego 2 linie tekstu: pustą linię oraz akapit zaczynający się od "Lorem ipsum dolor ...".
-2. Następnie zmodyfikowano  plik nowy_plik.txt, dopisując do niego linię o treści: "Hello world".
-EOF
 
-  710  cat GIT_5_diff.txt
-  711  cd ~/GIT_roboczy/my_first_repo_GIT_3
-  712  nano GIT_5_diff.txt
-  713  cd ~/GIT_roboczy/my_first_repo_GIT_3 && git log > GIT_6_log.txt && git log --oneline > GIT_6_log_oneline.txt
-  714  cat GIT_6_log_oneline.txt
-  715  git show <HASH> > GIT_6_show.txt
-  716  cd ~/GIT_roboczy/my_first_repo_GIT_3 && git log --oneline
-  717  git show HEAD > GIT_6_show.txt
-  718  git add GIT_6_log.txt GIT_6_log_oneline.txt GIT_6_show.txt && git commit -m "Dodanie  plików GIT_6_log.txt, GIT_6_log_oneline.txt oraz GIT_6_show.txt"
-  719  cd ~/GIT_roboczy/hello-world || cd ~/hello-world
-  720  find ~ -iname "*hello*world*" -maxdepth 3 2>/dev/null
-  721  cd ~ && ls -la
-  722  cd ~/hello-world || cd ~/Hello-World
-  723  cd ~/GIT_roboczy && git clone https://github.com/octocat/Hello-World.git hello-world && cd hello-world
-  724  cd ~/GIT_roboczy/hello-world || cd ~/hello-world
-  725  git log -n 3
-  726  git log --stat
-  727  git log --relative-date
-  728  git log --graph
-  729  git log --pretty=format:"%h - %an, %ar : %s"
-  730  git log --all --oneline
-  731  git log --author="Octocat"
-  732  git log -p -n 2
-  733  cd ~/GIT_roboczy/my_first_repo_GIT_3 && git status
-  734  git add . && git commit -m "Zatwierdzenie plików"
-  735  cd ~/GIT_roboczy/my_first_repo_GIT_3 && history | tail -n 30 > GIT_6 && nano GIT_6
+cd ~/GIT_roboczy/my_first_repo_GIT_3
 git shortlog -s -n
 git log -S "README" --oneline
 git blame README.md
+nano GIT_5_diff.txt
+cd ~/GIT_roboczy/my_first_repo_GIT_3 && git log > GIT_6_log.txt && git log --oneline > GIT_6_log_oneline.txt
+cat GIT_6_log_oneline.txt
+git show <HASH> > GIT_6_show.txt
+cd ~/GIT_roboczy/my_first_repo_GIT_3 && git log --oneline
+git show HEAD > GIT_6_show.txt
+git add GIT_6_log.txt GIT_6_log_oneline.txt GIT_6_show.txt && git commit -m "Dodanie  plików GIT_6_log.txt, GIT_6_log_oneline.txt oraz GIT_6_show.txt"
+cd ~/GIT_roboczy/hello-world || cd ~/hello-world
+find ~ -iname "*hello*world*" -maxdepth 3 2>/dev/null
+cd ~ && ls -la
+cd ~/hello-world || cd ~/Hello-World
+cd ~/GIT_roboczy && git clone https://github.com/octocat/Hello-World.git hello-world && cd hello-world
+cd ~/GIT_roboczy/hello-world || cd ~/hello-world
+git log -n 3
+git log --stat
+git log --relative-date
+git log --graph
+git log --pretty=format:"%h - %an, %ar : %s"
+git log --all --oneline
+git log --author="Octocat"
+git log -p -n 2
+cd ~/GIT_roboczy/my_first_repo_GIT_3 && git status
+git add . && git commit -m "Zatwierdzenie plików"
+cd ~/GIT_roboczy/my_first_repo_GIT_3 && history | tail -n 30 > GIT_6 && nano GIT_6
+
