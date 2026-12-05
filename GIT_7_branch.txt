@@ -1,0 +1,14 @@
+*   83053e3 Rozwiązanie konfliktu w README.md i scalenie gałęzi test
+|\  
+| * 728d9db Dopisz tekst powodujący konflikt w README.md na gałęzi test
+| * 40ea42a Dodanie plików GIT_7_ls, GIT_7_status i GIT_7_log na gałęzi test
+* | 41e7e38 Aktualizacja README.md na gałęzi master
+|/  
+* 7b430a3 Dodaj kolejne 3 komendy historii do GIT_6
+* 064a87f Dodaj kolejne 3 komendy historii do GIT_6
+* f35ca42 Zatwierdzenie plików
+* 381beca Dodanie  plików GIT_6_log.txt, GIT_6_log_oneline.txt oraz GIT_6_show.txt
+* ad25ef3 Dodaj README.md
+* 11cc7c1 Przywróć GIT_4_status1.txt oraz zapisz pliki statusu
+* f9ea0d5 Dodaj GIT_4_status1.txt i GIT_4_status2.txt
+* f6d6486 Dodaj GIT_1_idea.txt i GIT_2_version.txt
