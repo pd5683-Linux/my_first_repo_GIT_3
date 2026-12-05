@@ -1,0 +1,121 @@
+commit eebcab63ff270692e5b7ad57c12ab709e5707b06
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 13:10:22 2026 +0100
+
+    GIT_8: uzupełnienie
+
+commit d420cefdfc70b42593612b41d51f5e014e9dda37
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 13:10:12 2026 +0100
+
+    GIT_8: stan repozytorium
+
+commit d360385f6c329ab7f1afa828713f4144214b35db
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 13:09:38 2026 +0100
+
+    Przywrócenie i zatwierdzenie plików ze schowka w zadaniu GIT_8
+
+commit c8b4ba11468a82a75b9899e17b4483e407e3f26e
+Merge: be1137c 4bde96e
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 13:08:59 2026 +0100
+
+    Merge branch 'test'
+
+commit 4bde96e67a1d1b203cc36c2f9c4d0b213b6f9414
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 13:08:50 2026 +0100
+
+    Zapisanie różnic git diff HEAD~1 HEAD do GIT_8_diff.txt
+
+commit ffd11b277a181f8523783f722c3b10aee118b911
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 13:08:45 2026 +0100
+
+    Zapisanie historii log do GIT_8_log.txt na gałęzi test
+
+commit be1137ccb412a06bf7e0d3553cccc5539d693d9c
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 13:08:08 2026 +0100
+
+    Zapisanie listy schowka git stash w zadaniu GIT_8
+
+commit 74e3684baab2a14b39b99ec34a610c89e4d9efd0
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 12:57:55 2026 +0100
+
+    Dodanie grafu historii gałęzi do GIT_7_branch.txt
+
+commit 83053e333d0bc6a90ba8dd6f60408f77d347e65c
+Merge: 41e7e38 728d9db
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 12:57:20 2026 +0100
+
+    Rozwiązanie konfliktu w README.md i scalenie gałęzi test
+
+commit 728d9db2e9e39f5a8d76b52323aa954e18b64c39
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 12:55:03 2026 +0100
+
+    Dopisz tekst powodujący konflikt w README.md na gałęzi test
+
+commit 41e7e38f8cc4ae86542b8394e2e3738d2ead85e9
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 12:53:28 2026 +0100
+
+    Aktualizacja README.md na gałęzi master
+
+commit 40ea42acbd452aa6ef26a3f3f08067a9cbf52d15
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 12:48:37 2026 +0100
+
+    Dodanie plików GIT_7_ls, GIT_7_status i GIT_7_log na gałęzi test
+
+commit 7b430a327c1c43025a60ff57f7c2394ac2ba17c4
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 03:11:25 2026 +0100
+
+    Dodaj kolejne 3 komendy historii do GIT_6
+
+commit 064a87f472d10f22d9ca669c1382b227db33a428
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 03:07:19 2026 +0100
+
+    Dodaj kolejne 3 komendy historii do GIT_6
+
+commit f35ca42a5b3dcd662b367b61a5996fbb0280bc7d
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 03:00:21 2026 +0100
+
+    Zatwierdzenie plików
+
+commit 381beca908ce902005a3cac7639ba0fc9a95094e
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 02:53:27 2026 +0100
+
+    Dodanie  plików GIT_6_log.txt, GIT_6_log_oneline.txt oraz GIT_6_show.txt
+
+commit ad25ef33ae3cde76b6495abce87a972b89ad98f6
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 02:32:19 2026 +0100
+
+    Dodaj README.md
+
+commit 11cc7c18472894da894ec1b88bce6a9b0a498813
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 02:30:44 2026 +0100
+
+    Przywróć GIT_4_status1.txt oraz zapisz pliki statusu
+
+commit f9ea0d51dd57b523af0d1513a8bff2654ff53d05
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 02:29:12 2026 +0100
+
+    Dodaj GIT_4_status1.txt i GIT_4_status2.txt
+
+commit f6d6486c2a3ec10d30af2888b778eb8614220edd
+Author: Ewelina Jałonicka <pd5683@pjwstk.edu.pl>
+Date:   Sat Dec 5 02:28:03 2026 +0100
+
+    Dodaj GIT_1_idea.txt i GIT_2_version.txt
